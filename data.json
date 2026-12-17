@@ -1,5 +1,30 @@
 [
   {
+    "id": "i223976378",
+    "name": "Evening Run",
+    "date": "17/12/2026 18:23",
+    "distance": 8.03,
+    "pace": "6:28",
+    "hr": 152,
+    "cadence": 183,
+    "elevation": 70.38267,
+    "load": 69,
+    "calories": 509,
+    "max_hr": 176,
+    "stride": 0.8438234,
+    "hr_zones": [
+      1100,
+      425,
+      245,
+      846,
+      480,
+      0,
+      0
+    ],
+    "ai_analysis": "<p>Không thể phân tích lúc này.</p>",
+    "raw_date": "2026-12-17T18:23:06"
+  },
+  {
     "id": "i223043626",
     "name": "Evening Run",
     "date": "15/12/2026 18:25",
@@ -1223,30 +1248,5 @@
     ],
     "ai_analysis": "<p>Không thể phân tích lúc này.</p>",
     "raw_date": "2026-10-02T18:16:28"
-  },
-  {
-    "id": "i191499390",
-    "name": "Evening Run",
-    "date": "29/09/2026 18:16",
-    "distance": 5.02,
-    "pace": "6:43",
-    "hr": 136,
-    "cadence": 183,
-    "elevation": 41.397575,
-    "load": 40,
-    "calories": 298,
-    "max_hr": 158,
-    "stride": 0.8137127,
-    "hr_zones": [
-      1526,
-      309,
-      199,
-      0,
-      0,
-      0,
-      0
-    ],
-    "ai_analysis": "<p>Không thể phân tích lúc này.</p>",
-    "raw_date": "2026-09-29T18:16:23"
   }
 ]
